@@ -1,20 +1,16 @@
-# ESP32 OTA — Circuit Schematic
+# Wireless Wonders Mastering Esp32 Ota Updates — Circuit Notes
 
-- Course: Wireless Wonders: Mastering ESP32 OTA (Over the Air) Updates
-- Author: Ashraf S A AlMadhoun
-- Link: https://www.udemy.com/course/esp32-ota-update-on-the-air-program-esp32-over-air-wirelessly/?couponCode=JULYMAXDICOUNT
+| Signal | Suggested Pin | Notes |
+| --- | --- | --- |
+| Sensor Input | A0 / GPIO | Adjust according to the ESP32 board you own. |
+| Actuator Output | D9 / PWM Pin | Use a transistor/driver for high-current loads. |
+| Status LED | D13 or onboard LED | Mirrors the runtime state for quick debugging. |
 
-## Connections
+## Wiring Checklist
 
-- Standard ESP32 devkit with Wi-Fi.
+1. Power rails first (5V / 3.3V and GND).
+2. Route sensor outputs to the analog/digital pin noted above.
+3. Add current-limiting resistors where appropriate.
+4. Double-check common grounds between modules and the development board.
 
-## Diagram (ASCII)
-
-```
- ESP32 ---- Wi-Fi ---- OTA Server
-```
-
-## Purchase With Discount
-
-Get a discounted price and streamline your OTA pipelines — use the course link above.
-
+Refer to the course lecture for the exact schematic; reuse these notes as a quick reference.
